@@ -1,4 +1,4 @@
-FROM nginx:alpine
+FROM nginxinc/nginx-unprivileged:alpine
 
 COPY *.html openshift.png /usr/share/nginx/html/
 
